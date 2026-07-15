@@ -1,0 +1,24 @@
+# Do not commit packaged binaries to this public repository.
+# Upload release ZIP files as GitHub Release assets instead.
+*.zip
+*.exe
+*.msi
+
+# Runtime and user files
+uploads/
+thumbs/
+outputs/
+data/
+tmp/
+release/
+build/
+dist/
+*.pdf
+*.csv
+*_pages.txt
+
+# Local state
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

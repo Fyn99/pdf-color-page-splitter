@@ -1,0 +1,19 @@
+PDF Color Splitter - Required Notice
+
+Copyright (c) 2026 Felix. All rights reserved.
+
+Official project:
+https://github.com/Fyn99/pdf-color-page-splitter
+
+License:
+PolyForm Noncommercial License 1.0.0
+https://polyformproject.org/licenses/noncommercial/1.0.0/
+
+This software is provided for personal, academic, and other non-commercial
+purposes only. Selling this software, selling a hosted version, bundling it
+into a paid service, or using it for paid document-processing / printing
+services requires prior written authorization from the copyright holder.
+
+Redistributions permitted by the license must include this notice and the
+license text. The in-app ownership notice links users back to the official
+project page.
